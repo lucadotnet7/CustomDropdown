@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Custom DropDown</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="content">
+    <script src="script.js"></script>
+    <form class="form" onsubmit="onAddOption(event)">
+      <div class="form-group">
+        <div class="form-group">
+          <label for="add-label-input">Set the label</label>
+          <input
+            type="text"
+            id="add-label-input"
+            placeholder="Add label for the option"
+            class="input"
+          />
+        </div>
+
+        <label for="add-value-input">Set the value</label>
+        <input
+          type="text"
+          id="add-value-input"
+          placeholder="Add value for the option"
+          class="input"
+        />
+      </div>
+
+      <button id="add-option-button" class="button" type="submit">
+        Add Option
+      </button>
+    </form>
+    <div id="dropdown-container"></div>
+  </body>
+</html>
